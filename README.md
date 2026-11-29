@@ -14,7 +14,7 @@ Windows Forms üzerinde `Timer` ile oyun döngüsü ve klavye olayları kullanı
 1. Visual Studio 2022 (17.8 veya üstü) ve **.NET 8 SDK** kurulu olmalıdır ("Masaüstü .NET geliştirme" iş yükü).
 2. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adi>/YMH219-FlappyBird.git
+   git clone https://github.com/MelihAhmetKocaman/YMH219-FlappyBird.git
    ```
 3. `FlappyBird.sln` dosyasını Visual Studio ile açın.
 4. `F5` ile derleyip çalıştırın. (Komut satırından: `dotnet run --project FlappyBird`)
